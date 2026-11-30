@@ -109,6 +109,9 @@ The MAESTRO (MIDI and Audio Edited for Synchronous Tracks and Organization) data
 ## [adl piano](https://github.com/lucasnfe/adl-piano-midi)
 A dataset of piano MIDI files, likely sourced from the internet and organized for research. It provides a broad collection of piano music in a symbolic format.
 
+## [MidiMus 25K](https://huggingface.co/datasets/RedCatTeam/MidiMus-25K)
+This is a tiny text-to-MIDI dataset. It has 25000 samples of MIDIs, 10 scales (major, minor, natural minor, ...), 7 genres (classical, jazz, pop...), 7 rhythms, etc.
+
 ## [POP909](https://github.com/music-x-lab/POP909-Dataset)
 A dataset of **909 popular songs** with professional, multi-track annotations. It includes separate tracks for melody, accompaniment, and the main vocal, as well as tempo and key annotations. It is highly valuable for research in popular music structure, arrangement, and performance.
 
