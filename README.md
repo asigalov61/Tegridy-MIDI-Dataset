@@ -355,6 +355,9 @@ The University of Rochester Multi-Modal Music Performance (URMP) dataset focuses
 ## [Slakh2100](https://doi.org/10.5281/zenodo.4599666)
 The Synthesized Lakh (Slakh) Dataset is a large-scale dataset for **music source separation and multi-instrument automatic transcription**. It contains **2100 automatically mixed multi-track audio pieces**, synthesized from the Lakh MIDI Dataset using professional, sample-based virtual instruments. The result is **145 hours of mixture data** with perfectly aligned, ground-truth MIDI files for each individual instrument track (e.g., Piano, Guitar, Drums, Bass). All audio is provided in FLAC format, and the dataset includes detailed metadata for each source track.
 
+## [Slakh2100 Alternatives](https://htmlpreview.github.io/?https://github.com/asigalov61/Tegridy-MIDI-Dataset/blob/master/Misc/MIDI_Audio_Datasets.html)
+A comprehensive guide to alternatives to Slakh2100. Compare stems, recording quality, note timing and reuse terms for MIDI-conditioned audio synthesis and transcription.
+
 ## [Internet Archive Music Dataset](https://huggingface.co/datasets/Telecom-Paris/iamd_v0)
 4.25 million captioned music segments from Creative-Commons audio on the Internet Archive — openly licensed audio paired with natural-language descriptions, at a scale hand-annotation cannot reach. Code is available [on GitHub](https://github.com/bvm810/IAMD)
 
