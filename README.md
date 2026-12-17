@@ -531,6 +531,7 @@ A curated list of online demos, colab notebooks, and software for audio processi
 
 <details>
 
+- **[Online] [OpenPiano](https://github.com/qiao/openpiano)** - Watch and hear any piano MIDI file played on an open-front upright piano in your browser.
 - **[Software] [MIDITrail](https://github.com/wdmss/MIDITrail)** - A 3D MIDI visualization software that displays notes falling down a "trail," providing an immersive view of the music's structure.
 - **[Software] [midis2jam2](https://github.com/wyskoj/midis2jam2)** - A 3D visualizer that animates instruments and notes from a MIDI file, creating a fun and engaging music video.
 - **[Software] [MIDIVisualizer](https://github.com/kosua20/MIDIVisualizer)** - A highly customizable, real-time 3D visualization application for MIDI files, built with OpenGL.
