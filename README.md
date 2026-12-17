@@ -538,6 +538,8 @@ A curated list of online demos, colab notebooks, and software for audio processi
 - **[Software] [MIDIFall](https://github.com/Gawehold/MIDIFall)** - A "falling notes" style visualizer (like in Guitar Hero) for MIDI files, built with Unity.
 - **[GitHub] [euphony](https://github.com/qiao/euphony)** - A web-based, interactive 3D MIDI visualizer that runs in the browser using Three.js.
 - **[GitHub] [midi picasso](https://github.com/Elvenson/midi_picasso)** - A creative tool that generates static visual art pieces based on the data and structure of a MIDI file.
+- **[GitHub] [Piano Simulator](https://github.com/fuleinist/piano-simulator)** - Three.js 88-key piano visualizer: MIDI playback, flowing note bars, and animated pianist hands for practice and video recording.
+- **[GitHub] [pianoize](https://github.com/zeikar/pianoize)** - Turn any song into a two-hand piano arrangement, played as falling notes.
 
 </details>
 
