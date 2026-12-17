@@ -123,6 +123,10 @@
 
 ### All scores MIDIs from select GitHub repos
 
+## 21) MIDI Audio Datasets
+
+### A comprehensive guide to alternatives to Slakh2100. Compare stems, recording quality, note timing and reuse terms for MIDI-conditioned audio synthesis and transcription.
+
 ***
 
 ### Project Los Angeles
