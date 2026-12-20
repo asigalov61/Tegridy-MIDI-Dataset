@@ -32,6 +32,26 @@
 
 ***
 
+<div align="center">
+
+  <h3>♫ Project Los Angeles Anthology ♫</h3>
+
+  <i>Where human creativity meets artificial intelligence.</i>
+  &nbsp; • &nbsp;
+  <a href="https://asigalov61.github.io/Project-Los-Angeles-Anthology/">
+    <img src="https://img.shields.io/badge/Discover_the_Music-6A5ACD?style=flat-square&logo=github&logoColor=white" alt="Discover the Music" align="center">
+  </a>
+
+  <p>
+    <b>Project Los Angeles · Tegridy Code</b>
+    &nbsp; | &nbsp;
+    <i>Code with Integrity. Build for Humanity.</i>
+  </p>
+
+</div>
+
+***
+
 <summary><h1>Must-have MIDI dataset</h1></summary>
 
 This list contains a wide variety of MIDI datasets, from massive, processed corpora designed for machine learning to smaller, thematic collections for specific research or hobbies. The descriptions below are based on the content of each provided link. You'll notice a few different "types" of datasets:
